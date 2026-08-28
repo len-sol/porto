@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ignatius Valentino Kurniawan — Database Administrator</title>
+<meta name="description" content="Portfolio of Ignatius Valentino Kurniawan — fresh Information Systems graduate focused on database development, QA, and data analysis.">
+
+<!-- Self-contained favicon, no external asset -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0E14'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='30' fill='%237C6FF0' text-anchor='middle'%3E%3E_%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- Toast for copy feedback -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="nav container">
+    <a href="#main" class="nav__brand" aria-label="Back to top" id="top">
+      <span class="nav__brand-dot" aria-hidden="true"></span>
+      <span class="nav__brand-text">ignatius<span class="nav__brand-accent">.dev</span></span>
+    </a>
+
+    <nav class="nav__links" id="navMenu" aria-label="Primary">
+      <a href="#about" class="nav__link">About</a>
+      <a href="#expertise" class="nav__link">Expertise</a>
+      <a href="#experience" class="nav__link">Experience</a>
+      <a href="#credentials" class="nav__link">Credentials</a>
+      <a href="#projects" class="nav__link">Projects</a>
+      <a href="#contact" class="nav__link nav__link--cta">Contact</a>
+    </nav>
+
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle menu">
+      <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-label="Introduction">
+    <div class="container hero__grid">
+      <div class="hero__intro reveal">
+        <p class="eyebrow">Database Administrator · QA · Data</p>
+        <h1 class="hero__name">Ignatius Valentino<br>Kurniawan<span class="hero__suffix">, S.Kom</span></h1>
+        <p class="hero__lede">Fresh Information Systems graduate who likes the quieter side of software — clean schemas, careful queries, and the data that comes out of them. Cum Laude, Unika Soegijapranata.</p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View projects</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+        <div class="hero__quicklinks" aria-label="Quick links">
+          <a href="https://github.com/len-sol" target="_blank" rel="noopener" class="iconlink" aria-label="GitHub profile" title="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.98 5.24.98 11.52c0 5.02 3.26 9.28 7.78 10.78.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.16.69-3.83-1.34-3.83-1.34-.52-1.31-1.26-1.66-1.26-1.66-1.03-.71.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.74 2.65 1.24 3.3.95.1-.73.4-1.24.72-1.53-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.9 10.9 0 0 1 5.72 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.79 1.17 1.8 1.17 3.04 0 4.35-2.66 5.31-5.19 5.59.41.35.77 1.05.77 2.12 0 1.53-.01 2.76-.01 3.14 0 .3.2.66.79.55 4.51-1.5 7.77-5.76 7.77-10.78C23.02 5.24 18.27.5 12 .5Z"/></svg>
+          </a>
+          <a href="mailto:ignatiusvalentinokurniawan@gmail.com" class="iconlink" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+          <a href="tel:+6282269861359" class="iconlink" aria-label="Phone" title="Phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__terminal reveal" aria-hidden="false">
+        <div class="terminal" role="img" aria-label="Terminal showing a query for Ignatius's role: Database Administrator, focused on Quality Assurance, Data Analysis and Blockchain Development, status Fresh Graduate Cum Laude, open to opportunities">
+          <div class="terminal__bar">
+            <span class="terminal__dot terminal__dot--r"></span>
+            <span class="terminal__dot terminal__dot--a"></span>
+            <span class="terminal__dot terminal__dot--g"></span>
+            <span class="terminal__tab">ignatius@career:~</span>
+          </div>
+          <div class="terminal__body" id="terminalBody"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container about__grid">
+      <div class="reveal">
+        <p class="eyebrow">01 — About</p>
+        <h2 id="about-title" class="section__title">Meticulous by habit, curious by default.</h2>
+        <p class="body-text">I'm a fresh Information Systems graduate from Unika Soegijapranata, drawn to databases, quality assurance, and the story hidden in data. I've designed and queried real database systems with SQL, then turned the results into something readable with Python.</p>
+        <p class="body-text">I like precision — checking the edge case, indexing the right column, writing the query that doesn't need a second draft. I'm easy to train, and I work just as well solo as I do on a team.</p>
+      </div>
+
+      <aside class="about__card reveal" aria-label="Quick facts">
+        <dl class="factlist">
+          <div class="factlist__row">
+            <dt>Based in</dt>
+            <dd>Jakarta, Indonesia</dd>
+          </div>
+          <div class="factlist__row">
+            <dt>Studying</dt>
+            <dd>B. Information Systems</dd>
+          </div>
+          <div class="factlist__row">
+            <dt>University</dt>
+            <dd>Unika Soegijapranata</dd>
+          </div>
+          <div class="factlist__row">
+            <dt>GPA</dt>
+            <dd>3.70 / 4.00 <span class="tag tag--amber">Cum Laude</span></dd>
+          </div>
+          <div class="factlist__row">
+            <dt>Timeline</dt>
+            <dd>2022 – 2026</dd>
+          </div>
+          <div class="factlist__row">
+            <dt>Status</dt>
+            <dd><span class="status-dot" aria-hidden="true"></span>Open to opportunities</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= EXPERTISE ================= -->
+  <section class="section section--alt" id="expertise" aria-labelledby="expertise-title">
+    <div class="container">
+      <p class="eyebrow">02 — Expertise</p>
+      <h2 id="expertise-title" class="section__title">A quick schema of what I work with.</h2>
+
+      <div class="schema reveal" role="table" aria-label="Skills schema">
+        <div class="schema__row schema__row--head" role="row">
+          <span role="columnheader">field</span>
+          <span role="columnheader">value</span>
+        </div>
+        <div class="schema__row" role="row">
+          <span class="schema__field" role="cell">languages</span>
+          <span class="schema__value" role="cell">
+            <span class="tag">HTML</span><span class="tag">PHP</span><span class="tag">Python</span><span class="tag">Solidity</span><span class="tag">SQL</span>
+          </span>
+        </div>
+        <div class="schema__row" role="row">
+          <span class="schema__field" role="cell">databases</span>
+          <span class="schema__value" role="cell">
+            <span class="tag">MariaDB</span><span class="tag">PostgreSQL</span>
+          </span>
+        </div>
+        <div class="schema__row" role="row">
+          <span class="schema__field" role="cell">tools</span>
+          <span class="schema__value" role="cell">
+            <span class="tag">Remix IDE</span><span class="tag">Git &amp; GitHub</span>
+          </span>
+        </div>
+        <div class="schema__row" role="row">
+          <span class="schema__field" role="cell">focus</span>
+          <span class="schema__value" role="cell">
+            <span class="tag tag--violet">Database Administrator</span><span class="tag tag--violet">Data Analyst</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section class="section" id="experience" aria-labelledby="experience-title">
+    <div class="container">
+      <p class="eyebrow">03 — Experience</p>
+      <h2 id="experience-title" class="section__title">Where I've put it to use.</h2>
+
+      <ol class="rail">
+        <li class="rail__item reveal">
+          <span class="rail__tag">Blockchain</span>
+          <h3 class="rail__title">Blockchain Digital Certificate Project</h3>
+          <p class="rail__desc">Built a blockchain-based certificate validator using Solidity smart contracts on Polygon, so certificates can't be quietly altered after issue. Used the Keccak-256 hash algorithm to generate unique certificate IDs with minimal on-chain storage and gas cost, plus a gamification layer that awards points by certificate level.</p>
+        </li>
+        <li class="rail__item reveal">
+          <span class="rail__tag">Academic</span>
+          <h3 class="rail__title">Information Systems Projects</h3>
+          <p class="rail__desc">Completed a range of academic projects spanning database management, web design, and data analytics — built with SQL, Python, and core Information Systems concepts.</p>
+        </li>
+        <li class="rail__item reveal">
+          <span class="rail__tag">Research</span>
+          <h3 class="rail__title">Research &amp; Development, UPS</h3>
+          <p class="rail__desc">Contributed to research-related activities: assisted with data analysis and reporting, and worked with the team to keep development tasks running smoothly.</p>
+        </li>
+        <li class="rail__item reveal">
+          <span class="rail__tag">Event</span>
+          <h3 class="rail__title">GECOFEST</h3>
+          <p class="rail__desc">Helped lead the event end to end — developing the concept, building timelines, organizing meetings, and overseeing execution on the day.</p>
+        </li>
+        <li class="rail__item reveal">
+          <span class="rail__tag">Organization</span>
+          <h3 class="rail__title">Himpunan — Internal Division</h3>
+          <p class="rail__desc">Ran internal activities aimed at strengthening unity among members and simplifying how the organization operated.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= CREDENTIALS ================= -->
+  <section class="section section--alt" id="credentials" aria-labelledby="credentials-title">
+    <div class="container">
+      <p class="eyebrow">04 — Credentials</p>
+      <h2 id="credentials-title" class="section__title">Education &amp; certificates.</h2>
+
+      <div class="edu-card reveal">
+        <div class="edu-card__main">
+          <h3>Bachelor of Information System</h3>
+          <p class="edu-card__school">Unika Soegijapranata</p>
+        </div>
+        <div class="edu-card__meta">
+          <span class="tag tag--amber">Cum Laude</span>
+          <span class="edu-card__gpa">GPA 3.70 / 4.00</span>
+          <span class="edu-card__years">2022 – 2026</span>
+        </div>
+      </div>
+
+      <div class="cert-grid">
+        <article class="cert-card reveal">
+          <h3 class="cert-card__title">Presenter, International Conference on IT</h3>
+          <p class="cert-card__desc">Presented at the International Conference on Information Technology in Semarang — "Blockchain-driven Gamification Model to Enhance Student Participation." <a href="https://ieeexplore.ieee.org/document/11233051" target="_blank" rel="noopener">Read the paper ↗</a></p>
+        </article>
+        <article class="cert-card reveal">
+          <h3 class="cert-card__title">GDG (Google Developer Group)</h3>
+          <p class="cert-card__desc">Contributed to GDG Semarang events — local meetups for developers interested in Google's developer technologies.</p>
+        </article>
+        <article class="cert-card reveal">
+          <h3 class="cert-card__title">Apple Foundation Program</h3>
+          <p class="cert-card__desc">Focused on app development using Figma and Swift.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="section" id="projects" aria-labelledby="projects-title">
+    <div class="container">
+      <p class="eyebrow">05 — Projects &amp; publications</p>
+      <h2 id="projects-title" class="section__title">A few things you can actually open.</h2>
+
+      <div class="proj-grid">
+        <article class="proj-card reveal">
+          <span class="proj-card__kind">Website sketch</span>
+          <h3 class="proj-card__title">WGP — Stabilizer Company</h3>
+          <p class="proj-card__desc">A concept marketing site for an industrial voltage-stabilizer company — clean product presentation with a clear path to inquiry.</p>
+          <a href="https://len-sol.github.io/wgp-website/" target="_blank" rel="noopener" class="proj-card__link">View site ↗</a>
+        </article>
+
+        <article class="proj-card reveal">
+          <span class="proj-card__kind">Website sketch</span>
+          <h3 class="proj-card__title">Pilangrejo — Village Profile</h3>
+          <p class="proj-card__desc">A concept site introducing a village — its profile, potential, and points of interest — to visitors and local government.</p>
+          <a href="https://len-sketch.github.io/Pilangrejo/" target="_blank" rel="noopener" class="proj-card__link">View site ↗</a>
+        </article>
+
+        <article class="proj-card reveal">
+          <span class="proj-card__kind">IEEE publication</span>
+          <h3 class="proj-card__title">Blockchain-driven Gamification Model</h3>
+          <p class="proj-card__desc">Conference paper on using a blockchain-driven gamification model to enhance student participation, presented in Semarang.</p>
+          <a href="https://ieeexplore.ieee.org/document/11233051" target="_blank" rel="noopener" class="proj-card__link">Read on IEEE ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <p class="eyebrow">06 — Contact</p>
+      <h2 id="contact-title" class="section__title">Open to database, QA &amp; data-focused roles.</h2>
+      <p class="body-text contact__lede">Based in Semarang, Indonesia. Reach out directly, or copy a detail below.</p>
+
+      <div class="contact-grid">
+        <button class="contact-tile reveal" data-copy="ignatiusvalentinokurniawan@gmail.com" data-label="Email">
+          <svg class="contact-tile__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <span class="contact-tile__label">Email</span>
+          <span class="contact-tile__value">ignatiusvalentinokurniawan@gmail.com</span>
+        </button>
+
+        <button class="contact-tile reveal" data-copy="+62 822-6986-1359" data-label="Phone number">
+          <svg class="contact-tile__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/></svg>
+          <span class="contact-tile__label">Phone</span>
+          <span class="contact-tile__value">+62 822-6986-1359</span>
+        </button>
+
+        <a class="contact-tile" href="https://github.com/len-sol" target="_blank" rel="noopener">
+          <svg class="contact-tile__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.98 5.24.98 11.52c0 5.02 3.26 9.28 7.78 10.78.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.16.69-3.83-1.34-3.83-1.34-.52-1.31-1.26-1.66-1.26-1.66-1.03-.71.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.74 2.65 1.24 3.3.95.1-.73.4-1.24.72-1.53-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.9 10.9 0 0 1 5.72 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.79 1.17 1.8 1.17 3.04 0 4.35-2.66 5.31-5.19 5.59.41.35.77 1.05.77 2.12 0 1.53-.01 2.76-.01 3.14 0 .3.2.66.79.55 4.51-1.5 7.77-5.76 7.77-10.78C23.02 5.24 18.27.5 12 .5Z"/></svg>
+          <span class="contact-tile__label">GitHub</span>
+          <span class="contact-tile__value">github.com/len-sol ↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__row">
+    <p>© <span id="year"></span> Ignatius Valentino Kurniawan — built with HTML, CSS &amp; JS, no database required.</p>
+    <a href="#main" class="back-to-top" id="backToTop" aria-label="Back to top">↑ Top</a>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
