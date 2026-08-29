@@ -221,4 +221,122 @@
       }
     });
   });
+
+  /* -----------------------------------------------------
+     Tic-tac-toe — "Beat the QA guy"
+     Human is X and moves first. The computer (O) plays a
+     perfect minimax game, so the best honest outcome is a
+     draw — a small nod to "checking every edge case".
+  ----------------------------------------------------- */
+  const tttBoardEl = document.getElementById('tttBoard');
+  const tttStatusEl = document.getElementById('tttStatus');
+  const tttResetBtn = document.getElementById('tttReset');
+
+  if (tttBoardEl && tttStatusEl && tttResetBtn) {
+    const WIN_LINES = [
+      [0, 1, 2], [3, 4, 5], [6, 7, 8],
+      [0, 3, 6], [1, 4, 7], [2, 5, 8],
+      [0, 4, 8], [2, 4, 6]
+    ];
+    const cells = Array.from(tttBoardEl.querySelectorAll('.ttt__cell'));
+    let board = Array(9).fill(null);
+    let gameOver = false;
+
+    function findWinner(b) {
+      for (const [a, b1, c] of WIN_LINES) {
+        if (b[a] && b[a] === b[b1] && b[a] === b[c]) return { mark: b[a], line: [a, b1, c] };
+      }
+      if (b.every((v) => v)) return { mark: 'draw', line: [] };
+      return null;
+    }
+
+    function minimax(b, player) {
+      const result = findWinner(b);
+      if (result) {
+        if (result.mark === 'O') return { score: 1 };
+        if (result.mark === 'X') return { score: -1 };
+        return { score: 0 };
+      }
+      const moves = [];
+      for (let i = 0; i < 9; i++) {
+        if (b[i]) continue;
+        b[i] = player;
+        const { score } = minimax(b, player === 'O' ? 'X' : 'O');
+        moves.push({ index: i, score });
+        b[i] = null;
+      }
+      const best = player === 'O' ? Math.max(...moves.map((m) => m.score)) : Math.min(...moves.map((m) => m.score));
+      const bestMoves = moves.filter((m) => m.score === best);
+      return { score: best, index: bestMoves[Math.floor(Math.random() * bestMoves.length)].index };
+    }
+
+    function paint() {
+      cells.forEach((cell, i) => {
+        cell.textContent = board[i] || '';
+        if (board[i]) {
+          cell.setAttribute('data-mark', board[i]);
+          cell.disabled = true;
+        }
+      });
+    }
+
+    function endGame(result) {
+      gameOver = true;
+      cells.forEach((c) => { c.disabled = true; });
+      if (result.mark === 'draw') {
+        tttStatusEl.textContent = 'Draw — no edge cases missed.';
+      } else if (result.mark === 'O') {
+        tttStatusEl.textContent = 'Found the gap. AI wins — reset to try again.';
+      } else {
+        tttStatusEl.textContent = 'You found the edge case. You win!';
+      }
+      result.line.forEach((i) => cells[i].classList.add('is-win'));
+    }
+
+    function computerMove() {
+      tttStatusEl.textContent = 'Thinking…';
+      window.setTimeout(() => {
+        const { index } = minimax(board.slice(), 'O');
+        if (index === undefined) return;
+        board[index] = 'O';
+        paint();
+        const result = findWinner(board);
+        if (result) {
+          endGame(result);
+        } else {
+          tttStatusEl.textContent = 'Your turn — X';
+        }
+      }, prefersReducedMotion ? 0 : 380);
+    }
+
+    function handleCellClick(e) {
+      const cell = e.currentTarget;
+      const index = Number(cell.getAttribute('data-index'));
+      if (gameOver || board[index]) return;
+
+      board[index] = 'X';
+      paint();
+      const result = findWinner(board);
+      if (result) {
+        endGame(result);
+        return;
+      }
+      computerMove();
+    }
+
+    function resetGame() {
+      board = Array(9).fill(null);
+      gameOver = false;
+      cells.forEach((cell) => {
+        cell.disabled = false;
+        cell.textContent = '';
+        cell.removeAttribute('data-mark');
+        cell.classList.remove('is-win');
+      });
+      tttStatusEl.textContent = 'Your turn — X';
+    }
+
+    cells.forEach((cell) => cell.addEventListener('click', handleCellClick));
+    tttResetBtn.addEventListener('click', resetGame);
+  }
 })();
