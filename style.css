@@ -460,6 +460,86 @@ button{ font: inherit; color: inherit; background: none; border: none; cursor: p
   .schema__row--head{ display: none; }
 }
 
+/* Expertise layout: schema left, tic-tac-toe right */
+.expertise__layout{
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 28px;
+  align-items: start;
+}
+.expertise__layout .schema{ margin-top: 0; }
+
+@media (max-width: 900px){
+  .expertise__layout{ grid-template-columns: 1fr; }
+}
+
+/* Tic-tac-toe — "Beat the QA guy" */
+.ttt{
+  background: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.ttt__eyebrow{
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 6px;
+}
+.ttt__title{ font-size: 17px; margin-bottom: 4px; }
+.ttt__status{
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-soft);
+  min-height: 18px;
+  margin: 6px 0 16px;
+}
+.ttt__board{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  width: 100%;
+  max-width: 220px;
+  margin-bottom: 16px;
+}
+.ttt__cell{
+  aspect-ratio: 1;
+  background: var(--ink-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color .15s var(--ease);
+}
+.ttt__cell:not(:disabled):hover{ border-color: var(--violet); }
+.ttt__cell:disabled{ cursor: default; }
+.ttt__cell[data-mark="X"]{ color: var(--violet); }
+.ttt__cell[data-mark="O"]{ color: var(--amber); }
+.ttt__cell.is-win{ border-color: var(--mint); background: color-mix(in srgb, var(--mint) 16%, var(--ink-raised)); }
+.ttt__reset{
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--violet);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 8px 16px;
+  transition: border-color .15s var(--ease);
+}
+.ttt__reset:hover{ border-color: var(--violet); }
+
 /* =========================================================
    EXPERIENCE — rail / timeline
    ========================================================= */
