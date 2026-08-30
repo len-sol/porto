@@ -18,7 +18,7 @@
     { prompt: 'whoami', output: 'Ignatius Valentino Kurniawan, S.Kom' },
     { prompt: 'SELECT role FROM career;', output: 'Database Administrator' },
     { prompt: 'SELECT focus FROM career;', output: 'Quality Assurance · Data Analysis · Blockchain Dev' },
-    { prompt: 'SELECT status;', output: 'Fresh Graduate, Cum Laude — open to opportunities' }
+    { prompt: 'SELECT status;', output: 'Fresh Graduate, Cum Laude · open to opportunities' }
   ];
 
   const terminalBody = document.getElementById('terminalBody');
