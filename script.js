@@ -284,9 +284,9 @@
       gameOver = true;
       cells.forEach((c) => { c.disabled = true; });
       if (result.mark === 'draw') {
-        tttStatusEl.textContent = 'Draw — no edge cases missed.';
+        tttStatusEl.textContent = 'Draw · no edge cases missed.';
       } else if (result.mark === 'O') {
-        tttStatusEl.textContent = 'Found the gap. AI wins — reset to try again.';
+        tttStatusEl.textContent = 'Found the gap. AI wins · reset to try again.';
       } else {
         tttStatusEl.textContent = 'You found the edge case. You win!';
       }
@@ -304,7 +304,7 @@
         if (result) {
           endGame(result);
         } else {
-          tttStatusEl.textContent = 'Your turn — X';
+          tttStatusEl.textContent = 'Your turn · X';
         }
       }, prefersReducedMotion ? 0 : 380);
     }
@@ -333,7 +333,7 @@
         cell.removeAttribute('data-mark');
         cell.classList.remove('is-win');
       });
-      tttStatusEl.textContent = 'Your turn — X';
+      tttStatusEl.textContent = 'Your turn · X';
     }
 
     cells.forEach((cell) => cell.addEventListener('click', handleCellClick));
