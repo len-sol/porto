@@ -288,12 +288,11 @@
     </div>
   </section>
 
-  <!-- ================= CONTACT ================= -->
   <section class="section section--alt" id="contact" aria-labelledby="contact-title">
     <div class="container">
       <p class="eyebrow">06 • Contact</p>
       <h2 id="contact-title" class="section__title">Open to database, QA &amp; data-focused roles.</h2>
-      <p class="body-text contact__lede">Based in Semarang, Indonesia. Reach out directly, or copy a detail below.</p>
+      <p class="body-text contact__lede">Based in Jakarta, Indonesia. Reach out directly, or copy a detail below.</p>
 
       <div class="contact-grid">
         <button class="contact-tile reveal" data-copy="ignatiusvalentinokurniawan@gmail.com" data-label="Email">
@@ -326,6 +325,21 @@
   </div>
 </footer>
 
+<aside id="cozy-room-widget" aria-label="Mini cozy room">
+  <div id="cozy-canvas-wrap">
+    <canvas id="cozy-canvas" width="120" height="100" role="img" aria-label="Pixel art room with a desk, sofa and bed"></canvas>
+    <div id="cozy-tooltip"></div>
+  </div>
+  <div id="cozy-status-pill">
+    <span class="cozy-dot" id="cozy-dot" aria-hidden="true"></span>
+    <button type="button" id="cozy-next-btn" title="Change activity"><span id="cozy-status-text" aria-live="polite">Coding on laptop</span></button>
+    <button type="button" id="cozy-toggle-btn" aria-expanded="true" aria-controls="cozy-canvas-wrap" aria-label="Hide cozy room">−</button>
+  </div>
+</aside>
+
+  
 <script src="script.js" defer></script>
+<script src="cozy-room.js" defer></script>
+  
 </body>
 </html>
