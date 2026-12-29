@@ -1,0 +1,84 @@
+/* Floating mini cozy room widget. Uses the tokens from style.css. */
+#cozy-room-widget{
+  position: fixed;
+  right: 20px;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index: 90; /* below the header (100) and toast (200) */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  user-select: none;
+}
+#cozy-canvas-wrap{
+  position: relative;
+  background: #12121e; /* the room stays a night scene in light mode too */
+  border: 1px solid color-mix(in srgb, var(--violet) 40%, var(--line));
+  border-radius: var(--radius);
+  padding: 6px;
+  box-shadow: 0 12px 32px rgba(0,0,0,.35);
+}
+#cozy-canvas-wrap.collapsed,
+#cozy-room-widget.at-footer #cozy-canvas-wrap{ display: none; }
+#cozy-canvas{
+  display: block;
+  width: 240px;
+  height: 200px;
+  image-rendering: pixelated;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+}
+#cozy-tooltip{
+  position: absolute;
+  display: none;
+  pointer-events: none;
+  white-space: nowrap;
+  background: rgba(11,11,18,.92);
+  border: 1px solid rgba(167,139,250,.5);
+  color: #c4b5fd;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+#cozy-status-pill{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ink-raised);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--text);
+  box-shadow: 0 4px 14px rgba(0,0,0,.25);
+}
+.cozy-dot{
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #a78bfa;
+  box-shadow: 0 0 6px #a78bfa;
+}
+#cozy-next-btn{ padding: 2px 0; }
+#cozy-toggle-btn{
+  color: var(--text-soft);
+  font-size: 16px;
+  line-height: 1;
+  min-width: 24px;
+  min-height: 24px;
+}
+#cozy-toggle-btn:hover{ color: var(--violet); }
+
+@media (max-width: 600px){
+  #cozy-room-widget{ right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
+  #cozy-canvas{ width: 192px; height: 160px; }
+}
+
+/* Room for the status pill under the footer text */
+.site-footer{ padding-bottom: 88px; }
+
+@media print{
+  #cozy-room-widget{ display: none; }
+}
